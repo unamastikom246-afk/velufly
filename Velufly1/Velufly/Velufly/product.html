@@ -1,0 +1,321 @@
+<!-- ========================= -->
+<!-- product.html -->
+<!-- VELUFLY -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta 
+    name="viewport" 
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Produk - Velufly</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICON -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+</head>
+
+<body class="product-page">
+
+  <!-- ========================= -->
+  <!-- OVERLAY -->
+  <!-- ========================= -->
+
+  <div class="overlay"></div>
+
+  <!-- ========================= -->
+  <!-- NAVBAR -->
+  <!-- ========================= -->
+
+  <header>
+
+    <div class="logo">
+      VELUFLY
+    </div>
+
+    <nav>
+
+      <ul>
+
+        <li>
+          <a href="index.html">
+
+            Beranda
+
+          </a>
+        </li>
+
+        <li>
+          <a href="about.html">
+
+            Tentang
+
+          </a>
+        </li>
+
+        <li>
+          <a 
+          href="product.html" 
+          class="active">
+
+            Produk
+
+          </a>
+        </li>
+
+        <li>
+          <a href="contact.html">
+
+            Kontak
+
+          </a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- ========================= -->
+  <!-- PRODUCT HERO -->
+  <!-- ========================= -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>
+        PRODUK KAMI
+      </h1>
+
+      <h2>
+        KOLEKSI TERBAIK <span class="bag-emoji">👜</span>
+      </h2>
+
+      <!-- LINE -->
+
+      <div class="line-wrapper">
+
+        <div class="line"></div>
+
+        <div class="diamond"></div>
+
+        <div class="line"></div>
+
+      </div>
+
+      <!-- TEXT -->
+
+      <p>
+
+        Pilihan furniture dan gift terbaik, fresh dan original, 
+        dibuat dengan bahan premium untuk kepuasan Anda.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- ========================= -->
+  <!-- PRODUCT SECTION -->
+  <!-- ========================= -->
+
+  <section class="product-section">
+
+    <!-- SEARCH BAR -->
+    <div class="search-container">
+
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input 
+        type="text" 
+        placeholder="Cari produk favorit..."
+        >
+      </div>
+
+    </div>
+
+    <!-- FILTER BUTTONS -->
+    <div class="filter-container">
+
+      <button class="filter-btn active" data-filter="all">
+        Semua
+      </button>
+
+      <button class="filter-btn" data-filter="furniture">
+        Furniture
+      </button>
+
+      <button class="filter-btn" data-filter="gift">
+        Gift
+      </button>
+
+      <button class="filter-btn" data-filter="best-seller">
+        Best Seller
+      </button>
+
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="product-grid">
+
+      <!-- PRODUCT 1 -->
+      <div class="product-card" data-category="furniture">
+
+        <div class="product-image">
+          <img src="img/gift.jpeg" alt="Product 1">
+          <div class="product-badge discount">-25%</div>
+          <button class="wishlist-btn">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+
+        <div class="product-info">
+          <h3>Gift Box</h3>
+          <div class="product-price">
+            <span class="price">Rp 112.500</span>
+            <span class="original-price">Rp 150.000</span>
+          </div>
+          <a href="Giftbox.html" class="buy-btn">
+            Beli Sekarang
+          </a>
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 2 -->
+      <div class="product-card" data-category="best-seller">
+
+        <div class="product-image">
+          <img src="img/lampu.jpeg" alt="Product 2">
+          <button class="wishlist-btn">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+
+        <div class="product-info">
+          <h3>Lampu Tidur</h3>
+          <div class="product-price">
+            <span class="price">Rp 100.000</span>
+          </div>
+          <a href="Lamputidur.html" class="buy-btn">
+            Beli Sekarang
+          </a>
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 3 -->
+      <div class="product-card" data-category="gift">
+
+        <div class="product-image">
+          <img src="img/bouqet.jpeg" alt="Product 3">
+          <div class="product-badge best-seller">Best Seller</div>
+          <button class="wishlist-btn">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+
+        <div class="product-info">
+          <h3>Flower Bouquet</h3>
+          <div class="product-price">
+            <span class="price">Rp 220.000</span>
+          </div>
+          <a href="bouqet.html" class="buy-btn">
+            Beli Sekarang
+          </a>
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 4 -->
+      <div class="product-card" data-category="best-seller">
+
+        <div class="product-image">
+          <img src="img/card.jpeg" alt="Product 4">
+          <button class="wishlist-btn">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+
+        <div class="product-info">
+          <h3>Handmade Card</h3>
+          <div class="product-price">
+            <span class="price">Rp 50.000</span>
+          </div>
+          <a href="handmadecard.html" class="buy-btn">
+            Beli Sekarang
+          </a>
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 5 -->
+      <div class="product-card" data-category="gift">
+
+        <div class="product-image">
+          <img src="img/jam.jpeg" alt="Product 5">
+          <div class="product-badge discount">-15%</div>
+          <button class="wishlist-btn">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+
+        <div class="product-info">
+          <h3>Jam Dinding</h3>
+          <div class="product-price">
+            <span class="price">Rp 63.750</span>
+            <span class="original-price">Rp 75.000</span>
+          </div>
+          <a href="jamdinding.html" class="buy-btn">
+            Beli Sekarang
+          </a>
+        </div>
+
+      </div>
+
+      <!-- PRODUCT 6 -->
+      <div class="product-card" data-category="furniture">
+
+        <div class="product-image">
+          <img src="img/gantungan.jpeg" alt="Product 6">
+          <div class="product-badge best-seller"></div>
+          <button class="wishlist-btn">
+            <i class="far fa-heart"></i>
+          </button>
+        </div>
+
+        <div class="product-info">
+          <h3>Gantungan Dinding</h3>
+          <div class="product-price">
+            <span class="price">Rp 55.000</span>
+          </div>
+          <a href="Gantungan dinding.html" class="buy-btn">
+            Beli Sekarang
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+
+</html>

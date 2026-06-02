@@ -1,0 +1,185 @@
+<!-- ========================= -->
+<!-- checkout.html -->
+<!-- VELUFLY -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta 
+    name="viewport" 
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Checkout - Velufly</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICON -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  >
+
+</head>
+
+<body class="checkout-page">
+
+  <!-- ========================= -->
+  <!-- OVERLAY -->
+  <!-- ========================= -->
+
+  <div class="overlay"></div>
+
+  <!-- ========================= -->
+  <!-- NAVBAR -->
+  <!-- ========================= -->
+
+  <header>
+
+    <div class="logo">
+    </div>
+
+  </header>
+
+  <!-- ========================= -->
+  <!-- CHECKOUT SECTION -->
+  <!-- ========================= -->
+
+  <section class="checkout-section">
+
+    <div class="checkout-container">
+
+      <div class="checkout-content">
+
+        <h1 class="checkout-title">
+          <i class="fas fa-shopping-cart"></i>
+          Checkout
+        </h1>
+
+        <div class="checkout-box">
+
+          <!-- PRODUCT INFO -->
+          <div class="product-checkout-info">
+
+            <div class="product-item">
+
+              <div class="product-image-small">
+                <img id="productImage" src="img/lampu.jpeg" alt="Product">
+              </div>
+
+              <div class="product-details">
+
+                <h3 id="productName">Lampu Tidur</h3>
+
+                <p id="productDescription">Lampu tidur estetik dengan desain modern dan pencahayaan aman</p>
+
+                <div class="product-quantity">
+                  <span>1 x </span>
+                  <span id="productPrice">Rp 100.000</span>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- CUSTOMER INFO FORM -->
+          <div class="customer-info-section">
+
+            <h2>Informasi Pengiriman</h2>
+
+            <form class="checkout-form" id="checkoutForm">
+
+              <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input 
+                type="text" 
+                id="fullName"
+                placeholder="Nama Lengkap"
+                required
+                >
+              </div>
+
+              <div class="form-group">
+                <label>Nomor WhatsApp</label>
+                <input 
+                type="text" 
+                id="whatsapp"
+                placeholder="Nomor WhatsApp"
+                required
+                >
+              </div>
+
+              <div class="form-group">
+                <label>Alamat Lengkap</label>
+                <input 
+                type="text" 
+                id="address"
+                placeholder="Alamat Lengkap"
+                required
+                >
+              </div>
+
+              <div class="form-group">
+                <label>Pilih Pengiriman</label>
+                <select id="shipping" required>
+                  <option value="">-- Pilih Pengiriman --</option>
+                  <option value="standard">Standar (5-7 hari) - Gratis</option>
+                  <option value="express">Ekspres (2-3 hari) - Rp 25.000</option>
+                </select>
+              </div>
+
+            </form>
+
+          </div>
+
+          <!-- ORDER SUMMARY -->
+          <div class="order-summary">
+
+            <h2>Ringkasan Pesanan</h2>
+
+            <div class="summary-item">
+              <span>Subtotal:</span>
+              <span id="subtotal">Rp 100.000</span>
+            </div>
+
+            <div class="summary-item">
+              <span>Biaya Pengiriman:</span>
+              <span id="shippingCost">Gratis</span>
+            </div>
+
+            <div class="summary-total">
+              <span>Total:</span>
+              <span id="totalPrice">Rp 100.000</span>
+            </div>
+
+          </div>
+
+          <!-- PAYMENT BUTTON -->
+          <button class="payment-btn" onclick="processCheckout()">
+            <i class="fas fa-lock"></i>
+            Buat Pesanan
+          </button>
+
+          <a href="product.html" class="back-to-products">
+            ← Kembali ke Produk
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+
+</html>
